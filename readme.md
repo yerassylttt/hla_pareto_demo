@@ -84,16 +84,19 @@ The same peptide sets used in the generation of binding proportions were used he
 TCIA datasets were filtered to include only 9-mers.
 
 The IEDB dataset was filtered to include class I allele–peptide pairs with binding affinity <500 nM. Alleles with fewer than 600 binding peptides were excluded. For each remaining allele, a position weight matrix (PWM) was calculated assuming positional independence:
+
 $$
 P(p \mid al) = \prod_{pos=1}^{9} P(aa_{pos} \mid al, pos).
 $$
 
 We also calculated a background amino-acid distribution from the pooled peptide datasets:
+
 $$
 P(p \mid bg) = \prod_{pos=1}^{9} P(aa_{pos} \mid bg, pos).
 $$
 
 For each peptide–allele pair, we computed the likelihood ratio:
+
 $$
 \frac{P(p \mid al)}{P(p \mid bg)} =
 \prod_{pos=1}^{9}
@@ -102,6 +105,7 @@ $$
 which measures how much more compatible a peptide is with an allele-specific motif than with a generic peptide model.
 
 This quantity was converted to a log-likelihood ratio (LLR):
+
 $$
 \log \frac{P(p \mid al)}{P(p \mid bg)} =
 \sum_{pos=1}^{9}
@@ -118,9 +122,11 @@ Finally, allele- and dataset-specific main effects were removed by centering the
 
 ### Dataset distance
 For multidimensional scaling (MDS), we estimate divergence between peptide sets. We do not use Jaccard distance because the datasets are very sparse (the combined datasets are on the order of $10^6$, while the entire universe of 9-mers is $20^9$). We first compute a PWM for each dataset and then compute divergence between the resulting probability distributions. We use Hellinger distance because it is among the simplest metrics for probability distributions:
+
 $$
 H(P, Q)=\frac{1}{\sqrt{2}}||\sqrt{P}-\sqrt{Q}||_2
 $$
+
 We then apply it position-wise and compute the average distance.
 
 ## Pareto task inference
