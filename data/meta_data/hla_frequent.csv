@@ -1,0 +1,1172 @@
+Allele,Category,Regions
+HLA-A02:01,widespread_very_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-A24:02,widespread_very_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-A01:01,widespread_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-A03:01,widespread_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-A11:01,widespread_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-A33:03,widespread_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-A02:03,local_frequent,EUR SWA NEA NAM SEA OCE
+HLA-A02:04,local_frequent,SAF EUR SWA NEA SAM
+HLA-A02:06,local_frequent,SAF NAF EUR SWA NEA NAM SEA OCE
+HLA-A02:07,local_frequent,EUR SWA NEA NAM SEA OCE
+HLA-A02:11,local_frequent,SAF EUR SWA NEA NAM SAM SEA OCE
+HLA-A02:22,local_frequent,NAF EUR SWA NEA NAM SAM SEA
+HLA-A11:02,local_frequent,EUR SWA NEA NAM SEA OCE
+HLA-A11:06,local_frequent,EUR NEA NAM SEA
+HLA-A23:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA
+HLA-A24:03,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-A24:07,local_frequent,EUR SWA NEA NAM SEA OCE
+HLA-A24:10,local_frequent,EUR SWA NEA SEA OCE
+HLA-A24:20,local_frequent,EUR SWA NEA NAM SEA
+HLA-A26:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-A29:02,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-A30:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-A30:02,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA
+HLA-A31:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-A32:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-A33:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-A34:01,local_frequent,SAF EUR SWA NEA NAM SEA OCE
+HLA-A68:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-A68:02,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-A74:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-A01:02,detected_only,SAF NAF EUR SWA NEA NAM SAM
+HLA-A01:03,detected_only,SAF NAF EUR SWA NEA NAM SEA
+HLA-A01:04,detected_only,EUR NAM OCE
+HLA-A01:06,detected_only,SAF EUR SWA
+HLA-A01:09,detected_only,SAF NAM OCE
+HLA-A01:11,detected_only,SWA
+HLA-A01:11,detected_only,OCE
+HLA-A01:12,detected_only,EUR
+HLA-A01:15,detected_only,NAM
+HLA-A01:16,detected_only,OCE
+HLA-A01:23,detected_only,SAF SWA
+HLA-A01:25,detected_only,EUR
+HLA-A01:290,detected_only,EUR
+HLA-A01:37,detected_only,EUR NAM
+HLA-A01:38,detected_only,EUR
+HLA-A02:01,detected_only,EUR SWA
+HLA-A02:02,detected_only,SAF NAF EUR SWA NEA NAM SAM
+HLA-A02:05,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA
+HLA-A02:08,detected_only,EUR SWA NEA NAM
+HLA-A02:09,detected_only,EUR SWA NEA SEA OCE
+HLA-A02:10,detected_only,SAF EUR SWA NEA NAM SEA
+HLA-A02:12,detected_only,EUR SWA NEA SAM SEA
+HLA-A02:13,detected_only,EUR SWA NEA SAM SEA
+HLA-A02:14,detected_only,SAF NAF EUR SWA NEA SAM
+HLA-A02:15,detected_only,NEA OCE
+HLA-A02:16,detected_only,SWA
+HLA-A02:17,detected_only,SAF EUR SWA NEA NAM SAM
+HLA-A02:18,detected_only,NEA OCE
+HLA-A02:19,detected_only,SWA NEA SAM SEA
+HLA-A02:20,detected_only,SAF EUR SWA NEA NAM OCE
+HLA-A02:21,detected_only,NEA
+HLA-A02:23,detected_only,SWA
+HLA-A02:24,detected_only,SAF EUR SWA OCE
+HLA-A02:25,detected_only,SAF SWA NEA
+HLA-A02:26,detected_only,SAF EUR SWA NEA
+HLA-A02:27,detected_only,EUR SEA
+HLA-A02:28,detected_only,NEA
+HLA-A02:29,detected_only,EUR NEA OCE
+HLA-A02:30,detected_only,EUR SEA OCE
+HLA-A02:31,detected_only,OCE
+HLA-A02:33,detected_only,NEA NAM OCE
+HLA-A02:34,detected_only,SAF EUR SWA NEA
+HLA-A02:35,detected_only,EUR SWA NEA
+HLA-A02:36,detected_only,SAF SWA NEA OCE
+HLA-A02:37,detected_only,SWA NEA SEA
+HLA-A02:38,detected_only,EUR SEA
+HLA-A02:40,detected_only,EUR SWA NEA NAM
+HLA-A02:42,detected_only,NEA OCE
+HLA-A02:43,detected_only,OCE
+HLA-A02:44,detected_only,NEA
+HLA-A02:45,detected_only,EUR SWA NEA
+HLA-A02:46,detected_only,NEA
+HLA-A02:48,detected_only,SWA SEA
+HLA-A02:49,detected_only,NEA
+HLA-A02:50,detected_only,SWA
+HLA-A02:51,detected_only,NEA NAM
+HLA-A02:52,detected_only,SWA SAM
+HLA-A02:53,detected_only,SWA
+HLA-A02:53,detected_only,NEA NAM SEA OCE
+HLA-A02:54,detected_only,NEA SEA
+HLA-A02:55,detected_only,EUR NEA
+HLA-A02:57,detected_only,SWA NAM
+HLA-A02:59,detected_only,OCE
+HLA-A02:83,detected_only,OCE
+HLA-A03:00,detected_only,NAF NAM
+HLA-A03:01,detected_only,SWA
+HLA-A03:02,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA
+HLA-A03:03,detected_only,EUR
+HLA-A03:04,detected_only,EUR
+HLA-A03:04,detected_only,OCE
+HLA-A03:05,detected_only,SWA
+HLA-A03:05,detected_only,EUR NEA
+HLA-A03:06,detected_only,EUR NAM OCE
+HLA-A03:06,detected_only,EUR NEA
+HLA-A03:07,detected_only,OCE
+HLA-A03:07,detected_only,SWA NEA
+HLA-A03:08,detected_only,EUR NEA
+HLA-A03:10,detected_only,NEA
+HLA-A03:11,detected_only,OCE
+HLA-A03:13,detected_only,SEA
+HLA-A03:13,detected_only,OCE
+HLA-A03:14,detected_only,OCE
+HLA-A03:14,detected_only,OCE
+HLA-A03:15,detected_only,OCE
+HLA-A03:16,detected_only,EUR
+HLA-A03:16,detected_only,EUR
+HLA-A03:17,detected_only,EUR OCE
+HLA-A03:18,detected_only,SWA
+HLA-A03:20,detected_only,EUR SEA OCE
+HLA-A03:21,detected_only,EUR
+HLA-A03:21,detected_only,OCE
+HLA-A03:24,detected_only,EUR
+HLA-A03:25,detected_only,SWA
+HLA-A03:26,detected_only,SWA
+HLA-A03:29,detected_only,OCE
+HLA-A03:29,detected_only,EUR
+HLA-A03:30,detected_only,SWA
+HLA-A03:33,detected_only,SWA NEA
+HLA-A03:33,detected_only,EUR
+HLA-A03:37,detected_only,EUR
+HLA-A03:37,detected_only,EUR
+HLA-A03:50,detected_only,SWA
+HLA-A03:50,detected_only,EUR
+HLA-A03:53,detected_only,EUR
+HLA-A03:56,detected_only,SWA
+HLA-A03:58,detected_only,EUR
+HLA-A03:69,detected_only,SWA
+HLA-A04:03,detected_only,NAM
+HLA-A04:11,detected_only,EUR SWA NAM
+HLA-A04:13,detected_only,NAM
+HLA-A04:15,detected_only,SWA
+HLA-A04:18,detected_only,EUR
+HLA-A04:20,detected_only,EUR
+HLA-A04:29,detected_only,EUR
+HLA-A04:29,detected_only,EUR
+HLA-A04:32,detected_only,SWA
+HLA-A04:36,detected_only,EUR
+HLA-A04:37,detected_only,SWA
+HLA-A04:38,detected_only,EUR
+HLA-A04:43,detected_only,SWA
+HLA-A05:02,detected_only,EUR
+HLA-A05:03,detected_only,EUR
+HLA-A05:15,detected_only,SWA
+HLA-A05:23,detected_only,EUR
+HLA-A05:31,detected_only,SWA
+HLA-A05:48,detected_only,SWA
+HLA-A05:49,detected_only,SWA
+HLA-A06:05,detected_only,SWA
+HLA-A06:06,detected_only,SWA
+HLA-A06:11,detected_only,NEA
+HLA-A06:31,detected_only,SWA
+HLA-A06:39,detected_only,SWA
+HLA-A06:41,detected_only,NAM
+HLA-A08:18,detected_only,NAM
+HLA-A08:32,detected_only,SWA
+HLA-A09:13,detected_only,SWA
+HLA-A09:14,detected_only,SWA
+HLA-A09:28,detected_only,SAF
+HLA-A11:03,detected_only,EUR SWA NEA SEA
+HLA-A11:04,detected_only,EUR SWA NEA SAM SEA OCE
+HLA-A11:05,detected_only,NEA
+HLA-A11:10,detected_only,EUR NEA
+HLA-A11:12,detected_only,SAF EUR NEA SEA
+HLA-A11:19,detected_only,NEA SEA
+HLA-A11:20,detected_only,SWA NEA
+HLA-A11:21,detected_only,SAF OCE
+HLA-A11:24,detected_only,SWA
+HLA-A11:32,detected_only,SEA
+HLA-A11:36,detected_only,SEA
+HLA-A11:38,detected_only,EUR SWA
+HLA-A11:39,detected_only,EUR
+HLA-A11:43,detected_only,NEA
+HLA-A12:13,detected_only,SWA
+HLA-A12:26,detected_only,EUR
+HLA-A12:29,detected_only,NAM
+HLA-A12:58,detected_only,SWA
+HLA-A13:44,detected_only,NAM
+HLA-A13:58,detected_only,SWA
+HLA-A14:24,detected_only,SWA
+HLA-A15:08,detected_only,NAM
+HLA-A23:02,detected_only,NEA
+HLA-A23:03,detected_only,SAF EUR SWA NEA
+HLA-A23:04,detected_only,SAF SWA NEA
+HLA-A23:05,detected_only,SAF SAM
+HLA-A23:09,detected_only,NEA
+HLA-A23:13,detected_only,EUR
+HLA-A23:17,detected_only,EUR SWA NAM
+HLA-A23:18,detected_only,EUR NAM
+HLA-A23:25,detected_only,SWA
+HLA-A23:30,detected_only,SWA NAM
+HLA-A24:02,detected_only,EUR SWA
+HLA-A24:02,detected_only,EUR
+HLA-A24:04,detected_only,SWA NEA NAM SEA OCE
+HLA-A24:05,detected_only,EUR SWA NEA NAM OCE
+HLA-A24:06,detected_only,SAF SWA NEA OCE
+HLA-A24:08,detected_only,SWA NEA SEA OCE
+HLA-A24:09,detected_only,SAF
+HLA-A24:11,detected_only,SAF SWA
+HLA-A24:13,detected_only,SAF SWA NEA OCE
+HLA-A24:14,detected_only,EUR SWA NEA NAM SAM
+HLA-A24:15,detected_only,NEA
+HLA-A24:17,detected_only,EUR SWA NEA SAM
+HLA-A24:18,detected_only,NEA
+HLA-A24:19,detected_only,SWA
+HLA-A24:21,detected_only,SWA NEA SEA
+HLA-A24:23,detected_only,SAF SWA NEA NAM SEA
+HLA-A24:24,detected_only,SWA
+HLA-A24:25,detected_only,EUR NEA
+HLA-A24:26,detected_only,EUR
+HLA-A24:27,detected_only,SWA
+HLA-A24:28,detected_only,EUR NEA SEA
+HLA-A24:29,detected_only,NEA
+HLA-A24:30,detected_only,NEA SEA
+HLA-A24:31,detected_only,SAF EUR NEA
+HLA-A24:33,detected_only,EUR SWA
+HLA-A24:34,detected_only,SAM
+HLA-A24:35,detected_only,NEA
+HLA-A24:40,detected_only,SAF
+HLA-A24:44,detected_only,NAM
+HLA-A24:46,detected_only,NEA
+HLA-A24:47,detected_only,EUR NAM
+HLA-A24:49,detected_only,SWA
+HLA-A24:50,detected_only,SWA
+HLA-A24:51,detected_only,SEA
+HLA-A24:56,detected_only,EUR SWA
+HLA-A24:57,detected_only,SAM
+HLA-A24:58,detected_only,EUR
+HLA-A25:01,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-A25:02,detected_only,NAF EUR
+HLA-A25:03,detected_only,EUR
+HLA-A25:04,detected_only,EUR
+HLA-A25:07,detected_only,EUR
+HLA-A25:12,detected_only,NAM
+HLA-A25:25,detected_only,SEA
+HLA-A25:28,detected_only,NEA
+HLA-A25:29,detected_only,NEA
+HLA-A25:32,detected_only,SWA
+HLA-A26:02,detected_only,EUR SWA NEA NAM SEA
+HLA-A26:03,detected_only,SAF EUR NEA SEA
+HLA-A26:04,detected_only,SWA
+HLA-A26:04,detected_only,NEA
+HLA-A26:05,detected_only,SAF EUR NEA
+HLA-A26:06,detected_only,NEA
+HLA-A26:07,detected_only,EUR SEA
+HLA-A26:08,detected_only,SAF EUR SWA NEA NAM SEA
+HLA-A26:09,detected_only,SAF EUR SWA
+HLA-A26:10,detected_only,SWA NEA OCE
+HLA-A26:11,detected_only,SWA NEA SEA
+HLA-A26:12,detected_only,SAF NAF SWA NEA
+HLA-A26:13,detected_only,EUR SWA NEA
+HLA-A26:15,detected_only,EUR OCE
+HLA-A26:16,detected_only,SEA
+HLA-A26:17,detected_only,SWA NAM OCE
+HLA-A26:18,detected_only,NEA SEA
+HLA-A26:20,detected_only,NEA SEA
+HLA-A26:23,detected_only,OCE
+HLA-A26:24,detected_only,OCE
+HLA-A26:25,detected_only,OCE
+HLA-A26:26,detected_only,EUR OCE
+HLA-A26:30,detected_only,SWA
+HLA-A26:36,detected_only,NEA
+HLA-A26:43,detected_only,SWA
+HLA-A26:49,detected_only,EUR
+HLA-A27:19,detected_only,SEA
+HLA-A27:25,detected_only,EUR
+HLA-A27:46,detected_only,SWA
+HLA-A28:47,detected_only,NAM
+HLA-A29:01,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-A29:01,detected_only,SWA
+HLA-A29:03,detected_only,SAF EUR
+HLA-A29:04,detected_only,SWA OCE
+HLA-A29:06,detected_only,EUR OCE
+HLA-A29:08,detected_only,OCE
+HLA-A29:09,detected_only,OCE
+HLA-A29:10,detected_only,EUR SWA NAM OCE
+HLA-A29:11,detected_only,SAF EUR SWA OCE
+HLA-A29:12,detected_only,NAM OCE
+HLA-A29:14,detected_only,SWA
+HLA-A29:15,detected_only,SAF
+HLA-A30:03,detected_only,SAF NAF SWA NAM
+HLA-A30:04,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA
+HLA-A30:06,detected_only,SAF SWA
+HLA-A30:07,detected_only,NAF
+HLA-A30:08,detected_only,SAF SWA NEA SEA
+HLA-A30:09,detected_only,SAF SWA NEA
+HLA-A30:10,detected_only,NAF SWA NAM SAM
+HLA-A30:11,detected_only,EUR SWA NEA
+HLA-A30:12,detected_only,NEA
+HLA-A30:15,detected_only,EUR
+HLA-A30:16,detected_only,SWA
+HLA-A30:17,detected_only,EUR
+HLA-A30:24,detected_only,EUR
+HLA-A30:25,detected_only,SWA
+HLA-A30:34,detected_only,SWA
+HLA-A31:02,detected_only,EUR SWA NEA NAM SEA
+HLA-A31:03,detected_only,SAF NEA
+HLA-A31:04,detected_only,SAF NAF EUR SWA NEA
+HLA-A31:05,detected_only,EUR SWA NEA
+HLA-A31:06,detected_only,SWA NEA
+HLA-A31:07,detected_only,SWA NAM
+HLA-A31:08,detected_only,EUR SWA NEA
+HLA-A31:09,detected_only,EUR SWA SAM
+HLA-A31:11,detected_only,EUR NEA
+HLA-A31:12,detected_only,SWA SAM
+HLA-A31:15,detected_only,EUR SAM
+HLA-A31:16,detected_only,EUR SWA
+HLA-A31:17,detected_only,NEA
+HLA-A31:20,detected_only,EUR
+HLA-A31:20,detected_only,NAM
+HLA-A31:26,detected_only,EUR
+HLA-A31:30,detected_only,EUR SWA
+HLA-A31:41,detected_only,SWA
+HLA-A31:43,detected_only,SWA
+HLA-A31:48,detected_only,EUR
+HLA-A32:02,detected_only,SAF NAF EUR SWA SAM
+HLA-A32:03,detected_only,SAF EUR SWA NEA
+HLA-A32:04,detected_only,EUR SWA
+HLA-A32:05,detected_only,NEA OCE
+HLA-A32:06,detected_only,EUR SWA NEA SEA
+HLA-A32:07,detected_only,EUR
+HLA-A32:08,detected_only,NEA
+HLA-A32:11,detected_only,EUR
+HLA-A32:26,detected_only,EUR
+HLA-A32:28,detected_only,SWA
+HLA-A33:04,detected_only,EUR NAM OCE
+HLA-A33:05,detected_only,EUR NAM OCE
+HLA-A33:06,detected_only,OCE
+HLA-A33:08,detected_only,SEA
+HLA-A33:09,detected_only,SWA
+HLA-A33:10,detected_only,SWA NEA
+HLA-A33:12,detected_only,EUR
+HLA-A33:14,detected_only,EUR
+HLA-A33:16,detected_only,EUR
+HLA-A33:18,detected_only,SAM
+HLA-A33:25,detected_only,NEA
+HLA-A33:30,detected_only,EUR
+HLA-A33:35,detected_only,SWA
+HLA-A33:46,detected_only,NAF
+HLA-A34:02,detected_only,SAF NAF EUR SWA NAM SAM
+HLA-A34:05,detected_only,SWA NAM OCE
+HLA-A36:01,detected_only,SAF NAF EUR SWA NAM SAM OCE
+HLA-A36:02,detected_only,EUR
+HLA-A36:03,detected_only,NAM SEA
+HLA-A36:04,detected_only,SWA NEA
+HLA-A43:01,detected_only,SAF SWA
+HLA-A66:01,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-A66:02,detected_only,SAF NAF EUR SWA NAM
+HLA-A66:03,detected_only,SAF SWA NAM
+HLA-A66:05,detected_only,SWA
+HLA-A66:17,detected_only,EUR
+HLA-A68:03,detected_only,EUR SWA NEA NAM SAM OCE
+HLA-A68:04,detected_only,EUR SEA
+HLA-A68:05,detected_only,NAM
+HLA-A68:06,detected_only,EUR SWA SAM
+HLA-A68:07,detected_only,NAM
+HLA-A68:08,detected_only,EUR
+HLA-A68:09,detected_only,EUR SWA
+HLA-A68:11,detected_only,EUR SWA
+HLA-A68:12,detected_only,EUR NEA SEA
+HLA-A68:13,detected_only,EUR SEA
+HLA-A68:15,detected_only,SWA
+HLA-A68:159,detected_only,EUR
+HLA-A68:16,detected_only,SAM
+HLA-A68:17,detected_only,EUR NAM SAM
+HLA-A68:19,detected_only,SAM
+HLA-A68:23,detected_only,SAM
+HLA-A68:24,detected_only,EUR SWA NEA
+HLA-A68:25,detected_only,EUR NAM
+HLA-A68:27,detected_only,SAF
+HLA-A68:30,detected_only,NAM
+HLA-A68:35,detected_only,EUR
+HLA-A68:38,detected_only,NEA
+HLA-A68:42,detected_only,SWA
+HLA-A68:55,detected_only,NAM
+HLA-A69:01,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA
+HLA-A70:32,detected_only,SWA
+HLA-A74:02,detected_only,SAF EUR SWA NAM SEA OCE
+HLA-A74:03,detected_only,SAF EUR SWA NAM SEA OCE
+HLA-A74:05,detected_only,SEA
+HLA-A74:06,detected_only,EUR NAM
+HLA-A74:09,detected_only,OCE
+HLA-A74:11,detected_only,OCE
+HLA-A74:13,detected_only,SWA
+HLA-A74:23,detected_only,NAM
+HLA-A80:01,detected_only,SAF NAF EUR SWA NEA NAM SAM
+HLA-B15:01,widespread_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B35:01,widespread_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B40:01,widespread_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B40:02,widespread_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B44:03,widespread_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B51:01,widespread_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B52:01,widespread_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B07:02,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B08:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B13:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B13:02,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B15:02,local_frequent,EUR SWA NEA NAM SEA OCE
+HLA-B15:03,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B15:04,local_frequent,EUR NEA NAM SAM
+HLA-B15:06,local_frequent,NEA OCE
+HLA-B15:07,local_frequent,EUR SWA NEA NAM SAM SEA
+HLA-B15:10,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B15:13,local_frequent,SAF EUR SWA NEA NAM SEA OCE
+HLA-B15:21,local_frequent,EUR SWA NEA SEA OCE
+HLA-B15:25,local_frequent,EUR SWA NEA NAM SEA OCE
+HLA-B15:32,local_frequent,SWA NEA SEA OCE
+HLA-B18:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B18:07,local_frequent,SAF NAF EUR SWA
+HLA-B27:03,local_frequent,SAF NAF EUR SWA NEA NAM SAM
+HLA-B27:04,local_frequent,EUR SWA NEA NAM SEA OCE
+HLA-B27:05,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B35:03,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B35:05,local_frequent,NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B35:06,local_frequent,EUR SWA NEA SAM
+HLA-B35:12,local_frequent,EUR SWA NAM SAM
+HLA-B35:19,local_frequent,NEA SAM
+HLA-B35:43,local_frequent,SAF EUR NEA NAM SAM SEA
+HLA-B38:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B38:02,local_frequent,EUR SWA NEA NAM SEA OCE
+HLA-B39:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B39:02,local_frequent,SAF EUR SWA NEA NAM SAM SEA
+HLA-B39:03,local_frequent,SAF EUR NAM SAM OCE
+HLA-B39:05,local_frequent,SAF NAF EUR NEA NAM SAM SEA
+HLA-B39:06,local_frequent,NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B39:09,local_frequent,EUR NEA NAM SAM SEA
+HLA-B40:03,local_frequent,EUR SWA NEA NAM SAM SEA
+HLA-B40:04,local_frequent,EUR NEA NAM SAM
+HLA-B40:05,local_frequent,EUR SWA NEA NAM SAM
+HLA-B40:06,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B40:10,local_frequent,EUR SWA NAM SEA OCE
+HLA-B42:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM
+HLA-B44:02,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B44:06,local_frequent,EUR SWA
+HLA-B45:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA
+HLA-B46:01,local_frequent,EUR SWA NEA NAM SAM SEA OCE
+HLA-B46:02,local_frequent,NEA SEA
+HLA-B48:01,local_frequent,EUR SWA NEA NAM SAM SEA OCE
+HLA-B48:02,local_frequent,EUR SWA NEA NAM SAM
+HLA-B48:03,local_frequent,EUR NEA NAM SAM SEA OCE
+HLA-B50:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B51:02,local_frequent,SAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B51:10,local_frequent,SWA NEA SAM SEA
+HLA-B53:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B54:01,local_frequent,EUR SWA NEA NAM SEA OCE
+HLA-B55:02,local_frequent,EUR SWA NEA NAM SEA OCE
+HLA-B56:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B56:02,local_frequent,SEA OCE
+HLA-B57:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B58:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B58:02,local_frequent,SAF NAF EUR SWA NEA NAM SEA
+HLA-B07:03,detected_only,EUR SWA NAM
+HLA-B07:04,detected_only,EUR SWA NAM
+HLA-B07:05,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B07:06,detected_only,SAF NAF EUR SWA NEA NAM SEA OCE
+HLA-B07:07,detected_only,SAF EUR SWA NEA
+HLA-B07:08,detected_only,SAF
+HLA-B07:09,detected_only,EUR
+HLA-B07:10,detected_only,EUR SWA NEA
+HLA-B07:12,detected_only,SAF NEA
+HLA-B07:13,detected_only,NEA
+HLA-B07:14,detected_only,EUR NEA SAM
+HLA-B07:15,detected_only,EUR NEA
+HLA-B07:17,detected_only,SAF
+HLA-B07:20,detected_only,EUR
+HLA-B07:22,detected_only,NEA
+HLA-B07:23,detected_only,NEA
+HLA-B07:26,detected_only,EUR SWA NAM
+HLA-B07:31,detected_only,NEA
+HLA-B07:33,detected_only,EUR NEA
+HLA-B07:36,detected_only,NEA
+HLA-B07:38,detected_only,EUR
+HLA-B07:48,detected_only,SWA
+HLA-B07:54,detected_only,SWA
+HLA-B08:01,detected_only,EUR
+HLA-B08:02,detected_only,SWA
+HLA-B08:03,detected_only,SAF SWA NEA OCE
+HLA-B08:04,detected_only,EUR SWA
+HLA-B08:05,detected_only,SAF EUR SWA NEA
+HLA-B08:08,detected_only,EUR
+HLA-B08:08,detected_only,EUR
+HLA-B08:09,detected_only,EUR
+HLA-B08:12,detected_only,SWA
+HLA-B08:17,detected_only,SWA
+HLA-B08:18,detected_only,EUR SWA NAM
+HLA-B08:21,detected_only,EUR
+HLA-B08:27,detected_only,SWA
+HLA-B08:36,detected_only,SAM
+HLA-B08:40,detected_only,SWA
+HLA-B08:52,detected_only,SWA
+HLA-B09:23,detected_only,SWA
+HLA-B13:03,detected_only,SAF EUR SWA NEA
+HLA-B13:04,detected_only,SAF SWA NEA SAM
+HLA-B13:06,detected_only,EUR
+HLA-B13:07,detected_only,SEA
+HLA-B13:08,detected_only,EUR
+HLA-B13:09,detected_only,NEA
+HLA-B13:10,detected_only,EUR
+HLA-B13:11,detected_only,NEA SEA
+HLA-B13:13,detected_only,SEA
+HLA-B13:26,detected_only,SWA
+HLA-B14:01,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B14:02,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B14:03,detected_only,SAF NAF EUR SWA NAM
+HLA-B14:04,detected_only,SAF SWA
+HLA-B14:05,detected_only,SAF
+HLA-B14:06,detected_only,SAF SWA
+HLA-B14:11,detected_only,SAM
+HLA-B14:14,detected_only,EUR
+HLA-B14:16,detected_only,EUR
+HLA-B14:18,detected_only,SWA
+HLA-B15:01,detected_only,EUR
+HLA-B15:05,detected_only,EUR SWA NEA SAM SEA OCE
+HLA-B15:08,detected_only,EUR SWA NEA NAM SAM SEA
+HLA-B15:09,detected_only,SAF EUR SWA NAM SAM
+HLA-B15:11,detected_only,EUR SWA NEA NAM SAM SEA OCE
+HLA-B15:12,detected_only,SWA NEA NAM SEA OCE
+HLA-B15:14,detected_only,EUR NAM
+HLA-B15:15,detected_only,EUR NAM SAM SEA
+HLA-B15:16,detected_only,SAF NAF EUR SWA NAM
+HLA-B15:17,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B15:18,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B15:19,detected_only,SEA
+HLA-B15:20,detected_only,EUR SWA NEA SAM
+HLA-B15:23,detected_only,SAF EUR OCE
+HLA-B15:24,detected_only,EUR SWA NEA NAM SEA
+HLA-B15:26,detected_only,NEA
+HLA-B15:27,detected_only,EUR SWA NEA NAM SEA OCE
+HLA-B15:28,detected_only,SWA NEA
+HLA-B15:29,detected_only,EUR SWA NEA NAM SEA
+HLA-B15:30,detected_only,EUR NAM
+HLA-B15:31,detected_only,SAF EUR SWA NEA NAM OCE
+HLA-B15:33,detected_only,EUR
+HLA-B15:34,detected_only,EUR SWA NEA
+HLA-B15:35,detected_only,EUR SWA NEA NAM SEA OCE
+HLA-B15:36,detected_only,SWA OCE
+HLA-B15:37,detected_only,SAF SWA NEA
+HLA-B15:38,detected_only,SWA NEA
+HLA-B15:39,detected_only,EUR NEA SEA
+HLA-B15:40,detected_only,SWA NEA
+HLA-B15:42,detected_only,EUR
+HLA-B15:45,detected_only,NEA
+HLA-B15:46,detected_only,SWA NEA SEA
+HLA-B15:47,detected_only,SWA NEA
+HLA-B15:48,detected_only,NEA
+HLA-B15:50,detected_only,NEA
+HLA-B15:51,detected_only,SWA
+HLA-B15:53,detected_only,NEA SEA
+HLA-B15:55,detected_only,SAF SWA
+HLA-B15:56,detected_only,NEA
+HLA-B15:58,detected_only,SWA NEA SEA
+HLA-B16:03,detected_only,NAF SAM
+HLA-B16:04,detected_only,SAF SWA
+HLA-B16:05,detected_only,NEA
+HLA-B16:06,detected_only,SEA
+HLA-B16:07,detected_only,SAF NAF
+HLA-B16:08,detected_only,SWA NEA SEA
+HLA-B16:10,detected_only,NEA
+HLA-B16:11,detected_only,EUR SWA NEA
+HLA-B16:13,detected_only,EUR
+HLA-B16:15,detected_only,SWA
+HLA-B16:16,detected_only,NEA
+HLA-B16:22,detected_only,EUR
+HLA-B16:26,detected_only,SEA
+HLA-B16:27,detected_only,NEA
+HLA-B16:43,detected_only,SWA
+HLA-B16:53,detected_only,SWA
+HLA-B17:03,detected_only,SWA
+HLA-B17:12,detected_only,NAM
+HLA-B17:33,detected_only,EUR
+HLA-B17:37,detected_only,EUR
+HLA-B17:41,detected_only,SWA
+HLA-B17:58,detected_only,SEA
+HLA-B18:02,detected_only,EUR SWA NEA SEA OCE
+HLA-B18:03,detected_only,SAF EUR SWA NAM SEA OCE
+HLA-B18:04,detected_only,SAF EUR NAM
+HLA-B18:05,detected_only,EUR NAM SAM OCE
+HLA-B18:06,detected_only,SWA
+HLA-B18:08,detected_only,SWA
+HLA-B18:09,detected_only,EUR SWA
+HLA-B18:11,detected_only,SWA
+HLA-B18:12,detected_only,SAF NAM
+HLA-B18:14,detected_only,EUR SWA
+HLA-B18:15,detected_only,SWA
+HLA-B18:17,detected_only,SAF OCE
+HLA-B18:18,detected_only,EUR SWA NAM
+HLA-B18:20,detected_only,EUR
+HLA-B18:21,detected_only,SEA
+HLA-B18:21,detected_only,SWA
+HLA-B18:25,detected_only,SAF
+HLA-B18:33,detected_only,EUR
+HLA-B18:35,detected_only,SWA
+HLA-B18:40,detected_only,NAF EUR SWA NAM
+HLA-B18:54,detected_only,EUR
+HLA-B20:25,detected_only,NAM
+HLA-B20:36,detected_only,EUR
+HLA-B20:57,detected_only,EUR
+HLA-B27:01,detected_only,EUR SWA NEA
+HLA-B27:02,detected_only,NAF EUR SWA NEA NAM SAM SEA
+HLA-B27:06,detected_only,EUR SWA NEA NAM SEA OCE
+HLA-B27:07,detected_only,NAF EUR SWA NEA NAM SEA
+HLA-B27:08,detected_only,NAF EUR SWA OCE
+HLA-B27:09,detected_only,NAF EUR OCE
+HLA-B27:11,detected_only,NEA
+HLA-B27:12,detected_only,NAF EUR NEA NAM SAM
+HLA-B27:13,detected_only,SAF EUR NEA
+HLA-B27:14,detected_only,EUR SWA
+HLA-B27:15,detected_only,EUR SEA
+HLA-B27:17,detected_only,EUR
+HLA-B27:19,detected_only,EUR
+HLA-B27:20,detected_only,NEA
+HLA-B27:21,detected_only,NEA
+HLA-B27:23,detected_only,EUR
+HLA-B27:24,detected_only,NEA SEA
+HLA-B27:30,detected_only,EUR
+HLA-B27:36,detected_only,SEA
+HLA-B27:53,detected_only,EUR
+HLA-B27:57,detected_only,EUR
+HLA-B35:02,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B35:04,detected_only,EUR SWA NEA NAM SAM
+HLA-B35:07,detected_only,EUR NAM OCE
+HLA-B35:08,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA
+HLA-B35:09,detected_only,NEA NAM SAM
+HLA-B35:10,detected_only,SWA NAM SAM
+HLA-B35:11,detected_only,NEA NAM SAM SEA
+HLA-B35:13,detected_only,SWA NEA
+HLA-B35:14,detected_only,EUR SWA NEA NAM SAM
+HLA-B35:15,detected_only,SWA NEA SAM
+HLA-B35:16,detected_only,NAM SAM
+HLA-B35:17,detected_only,SAF SWA NEA NAM SEA OCE
+HLA-B35:18,detected_only,SAM
+HLA-B35:20,detected_only,SAF SWA NEA NAM SAM SEA OCE
+HLA-B35:21,detected_only,SWA NAM SAM
+HLA-B35:22,detected_only,SAM
+HLA-B35:23,detected_only,NAM
+HLA-B35:24,detected_only,EUR NAM
+HLA-B35:27,detected_only,EUR SWA OCE
+HLA-B35:28,detected_only,NEA
+HLA-B35:29,detected_only,OCE
+HLA-B35:30,detected_only,SEA OCE
+HLA-B35:32,detected_only,NAF EUR SWA NEA SEA
+HLA-B35:33,detected_only,EUR
+HLA-B35:34,detected_only,SAF EUR NAM
+HLA-B35:35,detected_only,NEA
+HLA-B35:37,detected_only,SWA
+HLA-B35:38,detected_only,EUR SWA
+HLA-B35:40,detected_only,OCE
+HLA-B35:41,detected_only,EUR NAM
+HLA-B35:42,detected_only,EUR OCE
+HLA-B35:44,detected_only,SAM
+HLA-B35:46,detected_only,NEA
+HLA-B35:48,detected_only,OCE
+HLA-B35:51,detected_only,NEA
+HLA-B35:52,detected_only,OCE
+HLA-B35:53,detected_only,OCE
+HLA-B35:55,detected_only,NAM
+HLA-B35:57,detected_only,EUR OCE
+HLA-B36:03,detected_only,SWA
+HLA-B36:04,detected_only,NEA
+HLA-B36:08,detected_only,SAM
+HLA-B36:20,detected_only,EUR
+HLA-B36:29,detected_only,OCE
+HLA-B37:01,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B37:02,detected_only,EUR SWA NAM
+HLA-B37:03,detected_only,EUR NAM
+HLA-B37:04,detected_only,NAF SWA SEA
+HLA-B37:05,detected_only,NEA
+HLA-B37:06,detected_only,EUR
+HLA-B37:08,detected_only,SWA
+HLA-B37:10,detected_only,EUR
+HLA-B37:17,detected_only,EUR
+HLA-B37:19,detected_only,SWA
+HLA-B37:31,detected_only,EUR
+HLA-B37:34,detected_only,EUR
+HLA-B38:03,detected_only,NAM
+HLA-B38:04,detected_only,NEA SEA
+HLA-B38:05,detected_only,EUR SWA SEA
+HLA-B38:06,detected_only,EUR NEA
+HLA-B38:08,detected_only,EUR NEA
+HLA-B38:14,detected_only,SWA
+HLA-B39:00,detected_only,EUR
+HLA-B39:01,detected_only,EUR
+HLA-B39:04,detected_only,EUR SWA NEA SAM SEA
+HLA-B39:07,detected_only,NEA NAM SAM SEA
+HLA-B39:08,detected_only,NAM
+HLA-B39:10,detected_only,SAF NAF EUR SWA NEA NAM
+HLA-B39:11,detected_only,NAM SAM SEA
+HLA-B39:12,detected_only,SAM
+HLA-B39:13,detected_only,NAM SAM
+HLA-B39:14,detected_only,NAM SAM
+HLA-B39:15,detected_only,EUR SWA NEA SEA OCE
+HLA-B39:23,detected_only,NEA
+HLA-B39:24,detected_only,SAF NAF EUR SWA NEA NAM
+HLA-B39:28,detected_only,EUR
+HLA-B39:31,detected_only,EUR SWA NAM SEA
+HLA-B39:36,detected_only,SEA
+HLA-B39:40,detected_only,EUR
+HLA-B39:42,detected_only,EUR
+HLA-B40:07,detected_only,NEA
+HLA-B40:08,detected_only,NEA NAM OCE
+HLA-B40:09,detected_only,NEA SAM
+HLA-B40:11,detected_only,SWA NEA NAM SAM SEA OCE
+HLA-B40:12,detected_only,SAF NAF SWA NEA NAM OCE
+HLA-B40:14,detected_only,NEA SEA OCE
+HLA-B40:16,detected_only,SAF NAF SWA NAM
+HLA-B40:18,detected_only,NEA SEA
+HLA-B40:19,detected_only,EUR NEA NAM
+HLA-B40:20,detected_only,NEA NAM
+HLA-B40:21,detected_only,NEA
+HLA-B40:22,detected_only,EUR OCE
+HLA-B40:23,detected_only,SWA SEA
+HLA-B40:25,detected_only,EUR NEA
+HLA-B40:26,detected_only,NEA
+HLA-B40:27,detected_only,NAM
+HLA-B40:30,detected_only,EUR NEA
+HLA-B40:32,detected_only,EUR SWA
+HLA-B40:35,detected_only,SEA OCE
+HLA-B40:36,detected_only,SEA
+HLA-B40:37,detected_only,SEA
+HLA-B40:38,detected_only,SEA
+HLA-B40:39,detected_only,SWA NEA
+HLA-B40:40,detected_only,SWA NEA SEA
+HLA-B40:42,detected_only,EUR NEA
+HLA-B40:43,detected_only,OCE
+HLA-B40:44,detected_only,NEA
+HLA-B40:46,detected_only,SWA
+HLA-B40:48,detected_only,SEA
+HLA-B40:49,detected_only,SEA OCE
+HLA-B40:50,detected_only,SWA NEA
+HLA-B40:52,detected_only,NEA SEA
+HLA-B40:53,detected_only,SWA NEA OCE
+HLA-B40:55,detected_only,SAF SEA OCE
+HLA-B40:56,detected_only,OCE
+HLA-B40:57,detected_only,OCE
+HLA-B41:01,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B41:02,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA
+HLA-B41:03,detected_only,SAF
+HLA-B41:04,detected_only,EUR
+HLA-B41:05,detected_only,EUR
+HLA-B41:06,detected_only,EUR
+HLA-B41:07,detected_only,EUR
+HLA-B41:14,detected_only,SWA
+HLA-B41:14,detected_only,SWA
+HLA-B41:18,detected_only,NEA
+HLA-B41:18,detected_only,EUR
+HLA-B41:21,detected_only,SEA
+HLA-B41:22,detected_only,EUR
+HLA-B41:35,detected_only,SWA
+HLA-B41:59,detected_only,NAM
+HLA-B42:02,detected_only,SAF NAF EUR SWA NAM SEA OCE
+HLA-B42:04,detected_only,SWA
+HLA-B42:05,detected_only,EUR
+HLA-B42:06,detected_only,SAF
+HLA-B42:08,detected_only,SWA
+HLA-B42:21,detected_only,SEA
+HLA-B43:49,detected_only,SEA
+HLA-B44:04,detected_only,EUR NAM
+HLA-B44:05,detected_only,SAF EUR SWA NAM SAM
+HLA-B44:07,detected_only,SAF EUR SWA
+HLA-B44:08,detected_only,EUR
+HLA-B44:09,detected_only,EUR SWA NEA
+HLA-B44:10,detected_only,SAF NAM
+HLA-B44:11,detected_only,SAM
+HLA-B44:12,detected_only,EUR NEA
+HLA-B44:13,detected_only,EUR
+HLA-B44:15,detected_only,SAF SWA NAM
+HLA-B44:17,detected_only,EUR
+HLA-B44:18,detected_only,NAF SWA NAM
+HLA-B44:19,detected_only,SAF EUR
+HLA-B44:20,detected_only,NAM
+HLA-B44:21,detected_only,EUR
+HLA-B44:22,detected_only,NEA
+HLA-B44:25,detected_only,EUR
+HLA-B44:26,detected_only,SAF
+HLA-B44:27,detected_only,SAF EUR SWA NAM
+HLA-B44:29,detected_only,EUR
+HLA-B44:45,detected_only,SAM
+HLA-B45:02,detected_only,SAF
+HLA-B45:03,detected_only,EUR
+HLA-B45:04,detected_only,SAF
+HLA-B45:06,detected_only,SEA
+HLA-B45:07,detected_only,SAF
+HLA-B45:27,detected_only,EUR
+HLA-B45:55,detected_only,EUR NAM
+HLA-B45:57,detected_only,EUR
+HLA-B47:01,detected_only,SAF NAF EUR SWA NEA NAM SAM OCE
+HLA-B47:02,detected_only,SAF
+HLA-B47:03,detected_only,SAF NAF SWA
+HLA-B48:04,detected_only,SWA NEA SEA
+HLA-B48:05,detected_only,SWA
+HLA-B48:06,detected_only,NEA
+HLA-B48:07,detected_only,NEA NAM
+HLA-B48:08,detected_only,NEA
+HLA-B48:09,detected_only,OCE
+HLA-B49:01,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA
+HLA-B49:02,detected_only,EUR
+HLA-B49:03,detected_only,SAF SWA
+HLA-B49:09,detected_only,EUR
+HLA-B49:11,detected_only,SWA
+HLA-B49:18,detected_only,EUR
+HLA-B49:44,detected_only,EUR
+HLA-B50:02,detected_only,SAF NAF EUR SWA NAM
+HLA-B50:04,detected_only,NAF NEA
+HLA-B50:45,detected_only,NAF
+HLA-B51:03,detected_only,EUR NEA
+HLA-B51:04,detected_only,SAF EUR SWA NEA SAM
+HLA-B51:05,detected_only,EUR SWA NAM SAM
+HLA-B51:06,detected_only,SAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B51:07,detected_only,EUR SWA NEA NAM SEA
+HLA-B51:08,detected_only,SAF NAF EUR SWA NEA NAM SEA
+HLA-B51:09,detected_only,EUR SWA NEA NAM
+HLA-B51:12,detected_only,SAF SWA
+HLA-B51:14,detected_only,SWA
+HLA-B51:15,detected_only,SWA
+HLA-B51:18,detected_only,SWA
+HLA-B51:19,detected_only,EUR SWA
+HLA-B51:21,detected_only,NEA
+HLA-B51:22,detected_only,EUR SEA
+HLA-B51:26,detected_only,EUR
+HLA-B51:29,detected_only,EUR SWA
+HLA-B51:30,detected_only,EUR
+HLA-B51:31,detected_only,SEA
+HLA-B51:32,detected_only,EUR
+HLA-B51:33,detected_only,NAF
+HLA-B51:34,detected_only,NEA
+HLA-B51:36,detected_only,NEA
+HLA-B51:37,detected_only,NEA
+HLA-B51:39,detected_only,SEA
+HLA-B51:55,detected_only,EUR
+HLA-B52:02,detected_only,EUR SWA NAM
+HLA-B52:04,detected_only,SWA
+HLA-B52:04,detected_only,EUR SWA NEA
+HLA-B52:05,detected_only,EUR NEA
+HLA-B52:06,detected_only,SWA
+HLA-B52:07,detected_only,SAF EUR OCE
+HLA-B52:10,detected_only,SWA
+HLA-B52:11,detected_only,NEA
+HLA-B52:19,detected_only,EUR
+HLA-B53:02,detected_only,SAF EUR SWA NEA NAM
+HLA-B53:03,detected_only,SAF EUR SWA NEA NAM
+HLA-B53:04,detected_only,SAF SWA
+HLA-B53:05,detected_only,SAF EUR NAM
+HLA-B53:07,detected_only,SAF SWA NEA
+HLA-B53:08,detected_only,SAF EUR
+HLA-B53:19,detected_only,NAM
+HLA-B53:22,detected_only,SWA
+HLA-B54:02,detected_only,NEA
+HLA-B54:13,detected_only,EUR NAM
+HLA-B54:17,detected_only,SEA
+HLA-B54:21,detected_only,NEA
+HLA-B54:23,detected_only,EUR
+HLA-B54:57,detected_only,SWA
+HLA-B55:01,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B55:03,detected_only,SWA
+HLA-B55:04,detected_only,NEA SEA OCE
+HLA-B55:05,detected_only,EUR
+HLA-B55:07,detected_only,NEA SEA
+HLA-B55:08,detected_only,NEA
+HLA-B55:10,detected_only,NEA
+HLA-B55:12,detected_only,NEA SEA
+HLA-B55:16,detected_only,NEA
+HLA-B55:17,detected_only,SWA
+HLA-B56:03,detected_only,SWA NEA SEA OCE
+HLA-B56:04,detected_only,EUR SWA NEA NAM SEA OCE
+HLA-B56:05,detected_only,SWA NEA
+HLA-B56:06,detected_only,EUR NEA
+HLA-B56:07,detected_only,OCE
+HLA-B56:09,detected_only,NEA
+HLA-B56:10,detected_only,SWA
+HLA-B56:11,detected_only,NEA
+HLA-B56:20,detected_only,EUR
+HLA-B56:24,detected_only,EUR
+HLA-B57:02,detected_only,SAF NAF EUR SWA NEA NAM
+HLA-B57:03,detected_only,SAF NAF EUR SWA NEA NAM SAM
+HLA-B57:04,detected_only,SAF SWA NAM
+HLA-B57:05,detected_only,NEA
+HLA-B57:06,detected_only,EUR OCE
+HLA-B57:08,detected_only,EUR
+HLA-B57:24,detected_only,SWA
+HLA-B58:06,detected_only,EUR SWA SEA
+HLA-B58:08,detected_only,NAF SWA
+HLA-B58:09,detected_only,EUR
+HLA-B58:10,detected_only,OCE
+HLA-B58:16,detected_only,EUR
+HLA-B58:18,detected_only,SWA
+HLA-B58:19,detected_only,SWA
+HLA-B58:21,detected_only,SWA NEA
+HLA-B58:22,detected_only,SWA
+HLA-B58:25,detected_only,NAM
+HLA-B59:01,detected_only,SWA NEA SEA
+HLA-B59:34,detected_only,SWA
+HLA-B67:01,detected_only,SAF EUR SWA NEA SAM SEA OCE
+HLA-B73:01,detected_only,SAF NAF EUR SWA NEA NAM SEA
+HLA-B78:01,detected_only,SAF NAF EUR SWA NAM SEA
+HLA-B78:02,detected_only,EUR SWA NEA SAM SEA
+HLA-B78:03,detected_only,SWA
+HLA-B78:05,detected_only,NEA
+HLA-B78:08,detected_only,SWA
+HLA-B81:01,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-B81:02,detected_only,SAF SEA
+HLA-B82:01,detected_only,SAF EUR NAM
+HLA-B82:02,detected_only,SAF NAF SWA
+HLA-C04:01,widespread_very_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-C01:02,widespread_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-C02:02,widespread_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-C03:03,widespread_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-C03:04,widespread_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-C06:02,widespread_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-C07:01,widespread_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-C07:02,widespread_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-C12:03,widespread_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-C03:02,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-C03:05,local_frequent,SAF EUR SWA NEA NAM SAM SEA
+HLA-C04:03,local_frequent,EUR SWA NEA NAM SEA OCE
+HLA-C04:04,local_frequent,SAF NAF EUR SWA NAM SEA
+HLA-C05:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-C07:03,local_frequent,EUR SWA OCE
+HLA-C07:17,local_frequent,EUR NAM SEA
+HLA-C08:01,local_frequent,SAF EUR SWA NEA NAM SAM SEA OCE
+HLA-C12:02,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-C14:02,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-C14:03,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA
+HLA-C15:02,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-C16:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM OCE
+HLA-C16:02,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA
+HLA-C17:01,local_frequent,SAF NAF EUR SWA NEA NAM SAM SEA
+HLA-C01:03,detected_only,EUR SWA NEA NAM SEA OCE
+HLA-C01:04,detected_only,EUR SWA
+HLA-C01:05,detected_only,SEA
+HLA-C01:06,detected_only,EUR SWA SAM SEA
+HLA-C01:07,detected_only,NAM
+HLA-C01:08,detected_only,EUR SEA
+HLA-C01:11,detected_only,EUR
+HLA-C01:12,detected_only,SWA
+HLA-C01:14,detected_only,SEA
+HLA-C01:17,detected_only,SWA SEA
+HLA-C01:21,detected_only,SWA
+HLA-C01:29,detected_only,EUR
+HLA-C01:44,detected_only,EUR
+HLA-C01:45,detected_only,EUR
+HLA-C01:52,detected_only,EUR
+HLA-C02:03,detected_only,SWA
+HLA-C02:04,detected_only,NAM
+HLA-C02:05,detected_only,SAF SWA
+HLA-C02:06,detected_only,EUR
+HLA-C02:07,detected_only,EUR NAM
+HLA-C02:08,detected_only,EUR SWA
+HLA-C02:10,detected_only,SAF NAF EUR SWA NEA NAM SAM
+HLA-C02:14,detected_only,NAF
+HLA-C02:16,detected_only,SWA
+HLA-C02:17,detected_only,SAF
+HLA-C02:25,detected_only,SEA
+HLA-C02:29,detected_only,EUR NAM
+HLA-C02:33,detected_only,EUR
+HLA-C02:43,detected_only,SWA
+HLA-C02:47,detected_only,EUR
+HLA-C03:06,detected_only,SWA NAM
+HLA-C03:07,detected_only,EUR SWA NAM SEA OCE
+HLA-C03:08,detected_only,SAF EUR NAM
+HLA-C03:09,detected_only,EUR SEA
+HLA-C03:10,detected_only,SAF EUR
+HLA-C03:11,detected_only,EUR SWA SAM SEA
+HLA-C03:13,detected_only,EUR
+HLA-C03:14,detected_only,EUR NAM
+HLA-C03:15,detected_only,NEA
+HLA-C03:16,detected_only,SWA SEA
+HLA-C03:17,detected_only,NAM
+HLA-C03:19,detected_only,EUR SWA
+HLA-C03:20,detected_only,EUR
+HLA-C03:23,detected_only,NEA
+HLA-C03:28,detected_only,SAM
+HLA-C03:37,detected_only,SEA
+HLA-C03:38,detected_only,EUR
+HLA-C03:40,detected_only,SEA
+HLA-C03:41,detected_only,SEA
+HLA-C03:43,detected_only,EUR NEA
+HLA-C03:46,detected_only,SEA
+HLA-C03:47,detected_only,EUR
+HLA-C04:00,detected_only,SWA
+HLA-C04:04,detected_only,NEA
+HLA-C04:05,detected_only,NAF EUR SWA
+HLA-C04:06,detected_only,EUR SEA OCE
+HLA-C04:07,detected_only,SAF EUR SWA NEA NAM SEA OCE
+HLA-C04:09,detected_only,EUR NAM
+HLA-C04:10,detected_only,SWA NEA SEA
+HLA-C04:11,detected_only,SWA
+HLA-C04:14,detected_only,EUR
+HLA-C04:15,detected_only,SAF EUR SWA NEA SAM SEA
+HLA-C04:16,detected_only,SWA
+HLA-C04:18,detected_only,NAF
+HLA-C04:20,detected_only,SWA
+HLA-C04:28,detected_only,SWA
+HLA-C04:29,detected_only,SWA SAM
+HLA-C04:30,detected_only,SWA
+HLA-C04:30,detected_only,EUR
+HLA-C04:32,detected_only,EUR
+HLA-C04:33,detected_only,EUR
+HLA-C04:37,detected_only,SWA
+HLA-C04:40,detected_only,SWA
+HLA-C04:54,detected_only,SWA
+HLA-C05:03,detected_only,NAF EUR
+HLA-C05:04,detected_only,SWA OCE
+HLA-C05:05,detected_only,EUR
+HLA-C05:06,detected_only,EUR
+HLA-C05:07,detected_only,NAM
+HLA-C05:08,detected_only,EUR
+HLA-C05:09,detected_only,EUR
+HLA-C05:10,detected_only,EUR
+HLA-C05:22,detected_only,EUR NAM SEA
+HLA-C05:25,detected_only,SWA
+HLA-C05:29,detected_only,EUR SWA
+HLA-C05:33,detected_only,SWA
+HLA-C05:34,detected_only,EUR
+HLA-C05:37,detected_only,EUR NAM
+HLA-C06:03,detected_only,EUR SWA NAM SEA
+HLA-C06:04,detected_only,EUR SWA NEA
+HLA-C06:05,detected_only,EUR
+HLA-C06:06,detected_only,SAF EUR SWA NEA SEA
+HLA-C06:07,detected_only,EUR
+HLA-C06:08,detected_only,SWA
+HLA-C06:11,detected_only,SAF EUR SWA
+HLA-C06:14,detected_only,SAM
+HLA-C06:16,detected_only,NAM
+HLA-C06:17,detected_only,EUR SWA
+HLA-C06:18,detected_only,SEA
+HLA-C06:26,detected_only,NAM
+HLA-C06:30,detected_only,SWA
+HLA-C06:32,detected_only,SEA
+HLA-C06:47,detected_only,SEA
+HLA-C06:58,detected_only,EUR
+HLA-C07:04,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-C07:05,detected_only,SAF NAF EUR SWA NEA SAM
+HLA-C07:06,detected_only,SAF NAF EUR SWA NAM SEA
+HLA-C07:07,detected_only,EUR SWA
+HLA-C07:08,detected_only,SAF EUR SWA NEA SEA
+HLA-C07:09,detected_only,EUR
+HLA-C07:10,detected_only,EUR SWA SEA
+HLA-C07:11,detected_only,SAF NAF EUR
+HLA-C07:12,detected_only,SAF EUR
+HLA-C07:13,detected_only,EUR
+HLA-C07:13,detected_only,SAF SWA SEA
+HLA-C07:14,detected_only,SAF SEA
+HLA-C07:15,detected_only,NAF EUR NEA
+HLA-C07:16,detected_only,EUR
+HLA-C07:164,detected_only,EUR
+HLA-C07:18,detected_only,SAF NAF EUR SWA NAM SAM
+HLA-C07:19,detected_only,SAF EUR SWA
+HLA-C07:21,detected_only,EUR SWA
+HLA-C07:22,detected_only,EUR
+HLA-C07:25,detected_only,SWA
+HLA-C07:25,detected_only,EUR
+HLA-C07:26,detected_only,SWA
+HLA-C07:27,detected_only,SAF EUR SWA NAM
+HLA-C07:29,detected_only,EUR
+HLA-C07:29,detected_only,EUR SWA SEA
+HLA-C07:31,detected_only,SWA
+HLA-C07:32,detected_only,EUR
+HLA-C07:38,detected_only,SAF
+HLA-C07:40,detected_only,EUR
+HLA-C07:41,detected_only,EUR SWA
+HLA-C07:43,detected_only,SEA
+HLA-C07:44,detected_only,SWA
+HLA-C07:46,detected_only,EUR
+HLA-C07:49,detected_only,SWA
+HLA-C07:51,detected_only,EUR
+HLA-C08:00,detected_only,EUR
+HLA-C08:02,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-C08:03,detected_only,SEA
+HLA-C08:03,detected_only,EUR SWA NEA NAM SAM SEA
+HLA-C08:04,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA
+HLA-C08:05,detected_only,EUR SWA OCE
+HLA-C08:06,detected_only,SEA
+HLA-C08:06,detected_only,SWA NAM
+HLA-C08:07,detected_only,EUR
+HLA-C08:08,detected_only,EUR
+HLA-C08:13,detected_only,SWA
+HLA-C08:13,detected_only,SWA
+HLA-C08:14,detected_only,SWA
+HLA-C08:15,detected_only,EUR
+HLA-C08:16,detected_only,SWA
+HLA-C08:20,detected_only,EUR
+HLA-C08:22,detected_only,NAM SEA
+HLA-C08:25,detected_only,SWA
+HLA-C08:26,detected_only,EUR
+HLA-C08:33,detected_only,EUR
+HLA-C08:34,detected_only,SWA
+HLA-C08:43,detected_only,SWA
+HLA-C09:02,detected_only,EUR
+HLA-C09:06,detected_only,EUR
+HLA-C09:08,detected_only,EUR
+HLA-C09:17,detected_only,SWA
+HLA-C09:18,detected_only,SWA
+HLA-C09:39,detected_only,SEA
+HLA-C10:19,detected_only,SEA
+HLA-C10:34,detected_only,EUR
+HLA-C11:01,detected_only,SWA
+HLA-C11:09,detected_only,SAF
+HLA-C11:56,detected_only,NAM
+HLA-C12:04,detected_only,SAF EUR SWA NEA OCE
+HLA-C12:05,detected_only,EUR SWA NAM
+HLA-C12:06,detected_only,EUR
+HLA-C12:07,detected_only,EUR SWA
+HLA-C12:09,detected_only,SWA
+HLA-C12:11,detected_only,EUR
+HLA-C12:12,detected_only,EUR
+HLA-C12:13,detected_only,EUR NAM
+HLA-C12:18,detected_only,SWA
+HLA-C12:20,detected_only,EUR
+HLA-C12:28,detected_only,EUR
+HLA-C12:34,detected_only,SWA
+HLA-C12:35,detected_only,NAM
+HLA-C12:40,detected_only,SWA
+HLA-C14:04,detected_only,EUR SWA NAM
+HLA-C14:05,detected_only,EUR
+HLA-C14:08,detected_only,EUR
+HLA-C14:09,detected_only,SEA
+HLA-C14:12,detected_only,SWA
+HLA-C14:25,detected_only,SWA
+HLA-C14:27,detected_only,EUR
+HLA-C14:47,detected_only,NAM
+HLA-C14:56,detected_only,SEA
+HLA-C15:02,detected_only,EUR
+HLA-C15:03,detected_only,SAF EUR SWA NEA SAM OCE
+HLA-C15:04,detected_only,SAF NAF EUR SWA NEA NAM SEA
+HLA-C15:05,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-C15:06,detected_only,NAF EUR SWA NAM
+HLA-C15:07,detected_only,EUR SWA NEA SAM SEA OCE
+HLA-C15:08,detected_only,EUR SWA NEA OCE
+HLA-C15:09,detected_only,EUR NAM
+HLA-C15:10,detected_only,NEA
+HLA-C15:11,detected_only,EUR SWA NAM
+HLA-C15:13,detected_only,NAF EUR SWA NEA NAM
+HLA-C15:15,detected_only,SWA
+HLA-C15:17,detected_only,EUR SWA
+HLA-C15:21,detected_only,SWA
+HLA-C15:24,detected_only,EUR
+HLA-C15:26,detected_only,SEA
+HLA-C15:54,detected_only,SWA
+HLA-C16:04,detected_only,SAF NAF EUR SWA NEA NAM SAM SEA OCE
+HLA-C16:05,detected_only,SWA
+HLA-C16:06,detected_only,EUR
+HLA-C16:06,detected_only,EUR
+HLA-C16:08,detected_only,EUR
+HLA-C16:09,detected_only,NAF EUR
+HLA-C16:10,detected_only,EUR
+HLA-C16:123,detected_only,SWA
+HLA-C16:15,detected_only,EUR
+HLA-C16:33,detected_only,NAM
+HLA-C16:44,detected_only,EUR
+HLA-C16:46,detected_only,SAF
+HLA-C16:55,detected_only,EUR
+HLA-C17:02,detected_only,SAF EUR SWA
+HLA-C17:03,detected_only,SAF NAF EUR SWA NAM SAM
+HLA-C17:12,detected_only,NAM
+HLA-C17:38,detected_only,EUR
+HLA-C18:01,detected_only,SAF NAF EUR SWA NAM
+HLA-C18:02,detected_only,SAF NAF EUR NAM
+HLA-C18:04,detected_only,SWA
+HLA-C18:11,detected_only,NAF
+HLA-C18:28,detected_only,NAM
+HLA-C19:21,detected_only,EUR
+HLA-C20:03,detected_only,NAF

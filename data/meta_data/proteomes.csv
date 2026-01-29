@@ -1,0 +1,51 @@
+proteome_id,Group,Organism,UniProt ID (if applicable),Date accessed,Number of proteins,Number of 9-mers,Source
+1,Viral,Rhinovirus,UP000232732,02.01.2026,1.0,,UniProt
+2,Viral,Influenza A virus,UP000009255,02.01.2026,13.0,,UniProt
+3,Viral,Epstein–Barr virus,UP000153037,02.01.2026,84.0,,UniProt
+4,Viral,Cytomegalovirus,UP000000938,02.01.2026,168.0,,UniProt
+5,Viral,Herpes simplex virus 1,UP000180758,02.01.2026,74.0,,UniProt
+6,Viral,Varicella-zoster virus,UP000002602,02.01.2026,69.0,,UniProt
+7,Viral,Adenovirus,UP000008167,02.01.2026,45.0,,UniProt
+8,Viral,Respiratory syncytial virus,UP000002472,02.01.2026,11.0,,UniProt
+9,Viral,Rotavirus,UP000001119,02.01.2026,12.0,,UniProt
+10,Viral,Parainfluenza virus,UP000109776,02.01.2026,10.0,,UniProt
+11,Viral,Human metapneumovirus,UP000001398,02.01.2026,9.0,,UniProt
+12,Viral,Human papillomavirus 16,UP000009251,02.01.2026,9.0,,UniProt
+13,Viral,Human papillomavirus 6b,UP000007676,02.01.2026,9.0,,UniProt
+14,Viral,Norovirus,UP000000826,02.01.2026,3.0,,UniProt
+15,Viral,Hepatitis B virus,UP000007930,02.01.2026,7.0,,UniProt
+16,Viral,SARS-CoV-2,UP000464024,02.01.2026,17.0,,UniProt
+17,Viral,Dengue virus,UP000002500,02.01.2026,1.0,,UniProt
+18,Viral,Human immunodeficiency virus 1,UP000002241,02.01.2026,9.0,,UniProt
+19,Viral,BK virus,UP000008475,02.01.2026,6.0,,UniProt
+20,Bacterial,Escherichia coli,UP000000625,02.01.2026,4402.0,,UniProt
+21,Bacterial,Staphylococcus aureus,UP000008816,02.01.2026,2889.0,,UniProt
+22,Bacterial,Streptococcus pneumoniae,UP000001452,02.01.2026,1915.0,,UniProt
+23,Bacterial,Streptococcus pyogenes,UP000000750,02.01.2026,1690.0,,UniProt
+24,Bacterial,Helicobacter pylori,UP000000429,02.01.2026,1554.0,,UniProt
+25,Bacterial,Mycobacterium tuberculosis,UP000001584,02.01.2026,3996.0,,UniProt
+26,Bacterial,Salmonella enterica,UP000008962,02.01.2026,4659.0,,UniProt
+27,Bacterial,Campylobacter jejuni,UP000000799,02.01.2026,1623.0,,UniProt
+28,Bacterial,Neisseria meningitidis,UP000000425,02.01.2026,2001.0,,UniProt
+29,Bacterial,Clostridioides difficile,UP000001978,02.01.2026,3762.0,,UniProt
+30,Fungal,Candida albicans,UP000000559,02.01.2026,6036.0,,UniProt
+31,Fungal,Aspergillus fumigatus,UP000002530,02.01.2026,9647.0,,UniProt
+32,Fungal,Cryptococcus neoformans,UP000002149,02.01.2026,6740.0,,UniProt
+33,Fungal,Malassezia furfur,UP000818624,02.01.2026,4532.0,,UniProt
+34,Fungal,Histoplasma capsulatum,UP000001631,02.01.2026,9214.0,,UniProt
+35,Protozoan,Plasmodium falciparum,UP000001450,02.01.2026,5361.0,,UniProt
+36,Protozoan,Plasmodium vivax,UP000008333,02.01.2026,5389.0,,UniProt
+37,Protozoan,Toxoplasma gondii,UP000001529,02.01.2026,8315.0,,UniProt
+38,Protozoan,Giardia lamblia,UP000001548,02.01.2026,4900.0,,UniProt
+39,Protozoan,Entamoeba histolytica,UP000001926,02.01.2026,7966.0,,UniProt
+40,Protozoan,Trypanosoma cruzi,UP000002296,02.01.2026,19242.0,,UniProt
+41,Protozoan,Leishmania donovani,UP000274082,02.01.2026,8326.0,,UniProt
+42,Multicellular,Ascaris lumbricoides,UP000036681,02.01.2026,23559.0,,UniProt
+43,Multicellular,Schistosoma mansoni,UP000008854,02.01.2026,10770.0,,UniProt
+44,Multicellular,Schistosoma haematobium,UP000471633,02.01.2026,14543.0,,UniProt
+45,Multicellular,Trichuris trichiura,UP000030665,02.01.2026,9624.0,,UniProt
+46,Multicellular,Ancylostoma duodenale,UP000054047,02.01.2026,27403.0,,UniProt
+47,Multicellular,Enterobius vermicularis,UP000274131,02.01.2026,12840.0,,UniProt
+48,Human,Human peptidome,UP000005640,02.01.2026,83607.0,,UniProt
+49,Tumor,Tumor-specific neoantigens,,02.01.2026,,,TCIA
+50,Tumor,Tumor-associated antigens,,02.01.2026,,,TANTIGEN
